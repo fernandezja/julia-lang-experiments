@@ -7,6 +7,7 @@ JuliaLang (The Julia Programming Language) experiments (code kata, practices, ex
 ```powershell
 winget install --id Julialang.Julia
 ```
+![Julia installation with winget](docs/image-001-julia-install-winget.png)
 
 ### macOS / Linux
 ```sh
