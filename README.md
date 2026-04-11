@@ -40,3 +40,6 @@ Star Wars greetings |    4      4  0.0s
 
 ## References
 - [JuliaLang | https://julialang.org/](https://julialang.org/)
+- [JuliaLang Documentation | https://docs.julialang.org/](https://docs.julialang.org/)
+- [JuliaLang Blog | Why We Created Julia](https://julialang.org/blog/2012/02/why-we-created-julia/)
+- [FreeCodeCamp | Machine learning with Julia – How to Build and Deploy a Trained AI Model as a Web Service](https://www.freecodecamp.org/news/machine-learning-using-julia/)
